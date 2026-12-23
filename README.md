@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261222-2000/caocuong123/boost-x-20261222/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261222-2000/caocuong123/boost-x-20261222/reward.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 
-Entry for the make.fun Boost X Daily bounty (boost-x-daily-20261222-2000) on 23/12/2026. The program checks POSTS.json, the list of X post URLs entered for this period, and copies it into the output directory named by MAKEFUN_OUTPUT_DIR or the first argument. It never writes into the repository directory itself when an output directory is given.
+Entry for the make.fun Boost X daily competition on 2026-12-23. The program validates the list of published X quote posts in POSTS.json and writes a copy to the output directory named by MAKEFUN_OUTPUT_DIR or the first argument.
 
 ## Run it
 
